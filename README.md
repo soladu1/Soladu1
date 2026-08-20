@@ -29,7 +29,7 @@ I'm a passionate Software Engineering student and Full-Stack Web Developer with 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,Next.js,vite" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,Next,vite" />
 </p>
 
 ### Backend
