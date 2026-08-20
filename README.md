@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Solomon Adugna
+# Hi , I'm Solomon Adugna
 
 ### Full-Stack Web Developer | Software Engineering Student
 
@@ -29,7 +29,7 @@ I'm a passionate Software Engineering student and Full-Stack Web Developer with 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,Next.js,vite" />
 </p>
 
 ### Backend
@@ -83,30 +83,6 @@ A full-stack discussion platform where users can register, authenticate, ask que
 A web application for managing car rental services and related operations.
 
 **Tech:** Web Development · Database
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=soladu1&show_icons=true&theme=transparent" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soladu1&layout=compact&theme=transparent" />
-
-</div>
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=soladu1&theme=transparent" />
-
-</div>
-
----
 
 ## 🌐 Connect With Me
 
